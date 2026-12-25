@@ -1,1 +1,17 @@
 Order_ID,Customer,Product,Quantity,Price,Order_Date,City,Payment
+101,Ravi,Laptop,2.0,50000.0,2026-01-01,Hyderabad,UPI
+102,Priya,Mobile,1.0,20000.0,2026-01-02,Chennai,Card
+103,Arun,Tablet,3.0,15000.0,2026-01-03,Bangalore,Cash
+104,Sneha,Laptop,,50000.0,2026-01-04,hyderabad,UPI
+105,Kiran,Mobile,2.0,,2026-01-05,Mumbai,Card
+106,Meena,Tablet,1.0,15000.0,2026-01-06,Chennai,Cash
+107,Rahul,Laptop,2.0,50000.0,2026-01-07,Delhi,UPI
+108,Anjali,Mobile,1.0,20000.0,2026-01-08,Mumbai,Card
+109,Vijay,Tablet,4.0,15000.0,2026-01-09,,Cash
+110,Pooja,Laptop,2.0,50000.0,2026-01-10,Hyderabad,UPI
+111,Ravi,Mobile,2.0,20000.0,2026-01-11,Chennai,UPI
+112,Divya,Laptop,1.0,50000.0,2026-01-12,Bangalore,Card
+113,Suresh,Tablet,3.0,15000.0,2026-01-13,Delhi,Cash
+114,Neha,Mobile,2.0,20000.0,2026-01-14,Mumbai,UPI
+115,Kiran,Laptop,1.0,50000.0,2026-01-15,hyderabad,Card
+101,Ravi,Laptop,2.0,50000.0,2026-01-01,Hyderabad,UPI
