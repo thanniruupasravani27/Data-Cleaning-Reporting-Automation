@@ -1,0 +1,4 @@
+Payment,Number_of_Orders,Total_Revenue
+Card,5,180000.0
+Cash,4,165000.0
+Upi,6,480000.0

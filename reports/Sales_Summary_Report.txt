@@ -1,0 +1,25 @@
+
+=====================================
+       SALES PERFORMANCE REPORT
+=====================================
+
+Total Orders: 15
+
+Total Revenue: Rs. 825,000.00
+
+Average Order Value: Rs. 55,000.00
+
+Total Products Sold: 29.0
+
+Top Selling Product:
+Laptop
+
+Top Revenue City:
+Hyderabad
+
+Most Used Payment Method:
+Upi
+
+=====================================
+       END OF REPORT
+=====================================
