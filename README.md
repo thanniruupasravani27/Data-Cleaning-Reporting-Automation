@@ -35,4 +35,4 @@ This project automates the process of cleaning sales data, analyzing it, and gen
 Developed an automated Python workflow for data cleaning, sales analysis, reporting, and dashboard generation.
 
 ## Author
-Thanniru Upa Sravani
+Thanniru Venu Gopal
